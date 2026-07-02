@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Department of Computer Science - Home</title>
+</head>
+<body>
+    <h1>Department of Computer Science</h1>
+
+    <h3>WELCOME</h3>
+    <b>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="faculty.html">Faculty</a> |
+    <a href="courses.html">Courses</a> |
+    <a href="contact.html">Contact</a>
+
+    <h2>Welcome to Our Department</h2>
+    <p>Our department provides high-quality education and research opportunities in computer science. Explore our website to learn more about our faculty, courses, and student activities.</p>
+</body>
+</html>
